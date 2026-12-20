@@ -1,2 +1,2 @@
-# SoundBot_Ultimate
+# SoundBot Ultimate Control Panel
 SoundBot for Discord
