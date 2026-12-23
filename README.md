@@ -1,8 +1,8 @@
 # 🎛 SoundBot Ultimate Control Panel
-![Python](https://shields.io)
-![Platform](https://shields.io)
-![License](https://shields.io)
-![Release](https://shields.io)
+![Platform](https://shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)
+![Release](https://shields.io/github/v/release/EazzyMAN/SoundBotUltimate?color=5865F2&label=Release)
+![Downloads](https://shields.io/github/downloads/EazzyMAN/SoundBotUltimate/total?color=23A55A&label=Downloads)
+
 
 **SoundBot Ultimate Control Panel** — это игровой саундборд для Discord с селектором-оверлеем поверх любых игр, сетевым мостом «Хост — Клиент» для совместного использования с друзьями, интерактивной панелью кнопок в чате (для управления с телефона) и системой статистики.
 
