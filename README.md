@@ -4,8 +4,8 @@
 ![Platform](https://shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)
 ![Release](https://shields.io/github/v/release/EazzyMAN/SoundBotUltimate?color=5865F2&label=Release)
 ![Downloads](https://shields.io/github/downloads/EazzyMAN/SoundBotUltimate/total?color=23A55A&label=Downloads)
-![Stars](https://shields.io/github/stars/EazzyMAN/SoundBotUltimate?style=social)
 ![Discord](https://shields.io/badge/Discord-Voice%20%26%20Buttons-5865F2?logo=discord&logoColor=white)
+![Stars](https://shields.io/github/stars/EazzyMAN/SoundBotUltimate?style=social)
 
 
 
