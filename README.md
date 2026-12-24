@@ -31,7 +31,7 @@
 ## Как пользоваться
 
 ### Режим Хоста (Сервер + Бот)
-1. Введите токен вашего бота (**[инструкция](https://github.com/EazzyMan/SoundBotUltimate/blob/main/README.md#%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-discord-%D0%B1%D0%BE%D1%82%D0%B0-%D1%82%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE-%D0%B4%D0%BB%D1%8F-%D1%85%D0%BE%D1%81%D1%82%D0%B0) по созданию и настройке Discord-бота ниже).
+1. Введите токен вашего бота ([инструкция](https://github.com/EazzyMan/SoundBotUltimate/blob/main/README.md#%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-discord-%D0%B1%D0%BE%D1%82%D0%B0-%D1%82%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE-%D0%B4%D0%BB%D1%8F-%D1%85%D0%BE%D1%81%D1%82%D0%B0) по созданию и настройке Discord-бота).
 2. Настройте папки и загрузите `.mp3` / `.wav` файлы на вкладках **«🎨 Цвета»** и **«📁 Звуки»**.
 3. Нажмите **«🚀 ЗАПУСТИТЬ SOUNDBOT ULTIMATE»**. Бот автоматически зайдет в голосовой канал вслед за вами.
 
