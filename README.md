@@ -1,4 +1,6 @@
 # 🎛 SoundBot Ultimate Control Panel
+<img width="1280" height="640" alt="SocialPreview" src="https://github.com/user-attachments/assets/7e543a8d-c97c-431e-a9f5-b6695027a7cd" />
+
 ![Platform](https://shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)
 ![Release](https://shields.io/github/v/release/EazzyMAN/SoundBotUltimate?color=5865F2&label=Release)
 ![Downloads](https://shields.io/github/downloads/EazzyMAN/SoundBotUltimate/total?color=23A55A&label=Downloads)
