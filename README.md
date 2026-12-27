@@ -90,10 +90,11 @@
      * `Connect` (`Подключаться`) *(подключение к голосовому каналу)*
      * `Speak` (`Говорить`) *(воспроизведение звуков)*
      
-4. В самом низу страницы скопируйте сгенерированную ссылку из поля **Generated URL** (Сгенерированный URL), вставьте её в адресную строку браузера, выберите свой Discord-сервер и нажмите **Продолжить**.
+4. В самом низу страницы скопируйте сгенерированную ссылку из поля **Generated URL** (Сгенерированный URL), вставьте её в адресную строку браузера, выберите свой Discord-сервер и нажмите **Авторизовать**.
 
    <img width="1609" height="807" alt="image" src="https://github.com/user-attachments/assets/a145253b-2f5d-426a-8c49-7c196ad92019" />
    
-   <img width="474" height="698" alt="image" src="https://github.com/user-attachments/assets/3b445770-0158-44ac-a531-26d3a6e7cb53" />
+   <img width="1024" height="809" alt="image" src="https://github.com/user-attachments/assets/8e87b4fb-54cc-49f1-9d19-994041819af7" />
+
 
 ---
