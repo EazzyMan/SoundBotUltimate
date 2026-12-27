@@ -73,6 +73,9 @@
    * ✅ **Message Content Intent**
 4. Нажмите зеленую кнопку **Save Changes** (Сохранить изменения) внизу экрана.
 
+   <img width="1884" height="939" alt="image" src="https://github.com/user-attachments/assets/bdf8de8a-19fd-4ad3-a042-a650e66bc21d" />
+
+
 ### 3. Настройка прав и приглашение бота на сервер
 1. В левом меню перейдите во вкладку **OAuth2** (или **OAuth2 → URL Generator**).
 2. В блоке **Scopes** (Области доступа) поставьте галочку напротив **`bot`**.
